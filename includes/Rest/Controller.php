@@ -30,7 +30,7 @@ defined( 'ABSPATH' ) || exit;
 
 final class Controller {
 
-	public const NAMESPACE = 'fieldpilot-for-acf/v1';
+	public const REST_NAMESPACE = 'fieldpilot-for-acf/v1';
 
 	public function __construct(
 		private readonly Engine $engine,
@@ -47,7 +47,7 @@ final class Controller {
 		$auth = array( $this, 'authorize' );
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/validate',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,
@@ -58,7 +58,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/plan',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,
@@ -69,7 +69,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/apply',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,
@@ -93,7 +93,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/field-groups',
 			array(
 				array(
@@ -117,7 +117,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/field-groups/(?P<key>[A-Za-z0-9_\-]+)',
 			array(
 				'methods'             => \WP_REST_Server::READABLE,
@@ -138,7 +138,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/history',
 			array(
 				'methods'             => \WP_REST_Server::READABLE,
@@ -162,7 +162,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/history/(?P<id>\d+)/rollback',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,
@@ -178,7 +178,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/schema',
 			array(
 				'methods'             => \WP_REST_Server::READABLE,
@@ -188,7 +188,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/self-test',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,
@@ -198,7 +198,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/prompt',
 			array(
 				// POST as well as GET: a long builder queue does not fit in a URL.
@@ -216,7 +216,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/tour/dismiss',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,
@@ -226,7 +226,7 @@ final class Controller {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/tour/reset',
 			array(
 				'methods'             => \WP_REST_Server::CREATABLE,

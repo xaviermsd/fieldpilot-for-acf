@@ -3,9 +3,9 @@ Contributors: xaviermsd
 Donate link: https://profiles.wordpress.org/xaviermsd/
 Tags: acf, advanced custom fields, ai, json, developer
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -178,6 +178,10 @@ AI you already use.
 6. Dashboard showing field group health, editable database groups, and guided tour launcher
 
 == Changelog ==
+
+= 1.1.1 =
+* Tested with WordPress 7.2.
+* Fixed: PHP 8.6 showed a deprecation notice because of a constant named "namespace". Renamed it. The plugin's REST address is unchanged.
 
 = 1.1.0 =
 The biggest FieldPilot update so far. It fixes bugs that could change things you did not ask to change, makes the plugin follow your ACF edition, and tightens WordPress.org compliance. Please update.
@@ -358,6 +362,9 @@ WordPress.org standards:
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Ready for WordPress 7.2 and PHP 8.6.
 
 = 1.1.0 =
 The biggest FieldPilot update yet: field types that follow your ACF edition, a new look, create-group and schema commands, and fixes for layouts that could land in the wrong field group, lost backslashes and rollbacks that wiped later changes. Please update.

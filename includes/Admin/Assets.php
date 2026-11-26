@@ -919,7 +919,7 @@ final class Assets {
 			'acfjp-admin',
 			'ACFJP',
 			array(
-				'root'     => esc_url_raw( rest_url( Controller::NAMESPACE ) ),
+				'root'     => esc_url_raw( rest_url( Controller::REST_NAMESPACE ) ),
 				'nonce'    => wp_create_nonce( 'wp_rest' ),
 				'logo'     => esc_url( ACFJP_URL . 'assets/images/fieldpilot-icon.png' ),
 				'editor'   => false === $editor ? null : $editor,
