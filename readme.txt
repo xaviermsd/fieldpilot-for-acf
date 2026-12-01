@@ -5,7 +5,7 @@ Tags: acf, advanced custom fields, ai, json, developer
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -178,6 +178,9 @@ AI you already use.
 6. Dashboard showing field group health, editable database groups, and guided tour launcher
 
 == Changelog ==
+
+= 1.1.2 =
+* Improved: the FieldPilot icon in the admin menu now matches your admin colour scheme, like the other menu icons.
 
 = 1.1.1 =
 * Tested with WordPress 7.2.
@@ -362,6 +365,9 @@ WordPress.org standards:
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+The admin menu icon now matches your admin colours.
 
 = 1.1.1 =
 Ready for WordPress 7.2 and PHP 8.6.
