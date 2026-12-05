@@ -13,7 +13,7 @@ Build ACF field groups with AI prompts and JSON. Built for ACF free and PRO. Pre
 
 == Description ==
 
-https://www.youtube.com/watch?v=FjoeySz05xw
+https://www.youtube.com/watch?v=0m4nQkuMR50
 
 Advanced Custom Fields has not changed how you author fields in a decade: you click
 through a UI, one field at a time. Meanwhile every developer has an AI that writes
