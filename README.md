@@ -69,7 +69,7 @@ Click a task to jump straight to how it works.
 
 ## Start from any field group, or make one
 
-<img src=".wordpress-org/screenshot-1.jpg" alt="Pick the target field group or create one in place" width="100%">
+<img src=".wordpress-org/screenshot-3.jpg" alt="Choose your field group. Click Import JSON. The new fields will go into this group." width="100%">
 
 1. On **FieldPilot > Import JSON**, pick the **Target Field Group**. Only groups FieldPilot can change are listed.
 2. No groups yet? Click **Add New Field Group**, type a title, click **Create & Select**. The group is created,
@@ -80,7 +80,7 @@ Click a task to jump straight to how it works.
 
 ## Describe fields, get a ready prompt
 
-<img src=".wordpress-org/screenshot-2.jpg" alt="The custom field builder, the queue and the generated prompt" width="100%">
+<img src=".wordpress-org/screenshot-5.jpg" alt="Add your first field. Do the same for every field you need." width="100%">
 
 1. Fill in a field across ACF's four tabs (General, Validation, Presentation, Conditional Logic) and click
    **Append Field to Queue**. Quick-add chips add common fields in one click; types your ACF cannot store are disabled.
@@ -106,7 +106,7 @@ No API key, nothing sent anywhere. You use whatever AI you already have.
 
 ## See every change before anything is written
 
-<img src=".wordpress-org/screenshot-3.jpg" alt="JSON editor on the left, live diff and safety checklist on the right" width="100%">
+<img src=".wordpress-org/screenshot-11.jpg" alt="See every change first. This is only a preview. Nothing is written yet." width="100%">
 
 1. Paste JSON into the editor, pick **Insert a template...**, or upload a `.json` file. FieldPilot patches,
    AI replies and native ACF exports all work.
@@ -177,7 +177,7 @@ Sloppy JSON is normalised, not rejected: `group` for `field_group`, `description
 
 ## Risky changes stop and ask
 
-<img src=".wordpress-org/screenshot-4.jpg" alt="A field type change flagged as destructive, with three choices" width="100%">
+<img src=".wordpress-org/screenshot-13.jpg" alt="You decide what happens. Pick one before you apply." width="100%">
 
 FieldPilot scans stored content before a change that could lose it: deleting a field or layout that holds
 data, or changing a field's type. The change is marked **destructive** and nothing is written until you choose.
@@ -192,7 +192,7 @@ A third checkbox must be ticked before **Apply** unlocks for a destructive batch
 
 ## Every change logged, ready to roll back
 
-<img src=".wordpress-org/screenshot-5.jpg" alt="The History screen with statuses, details and a Roll back button" width="100%">
+<img src=".wordpress-org/screenshot-16.jpg" alt="Changed your mind? Open FieldPilot, then History. Every change you applied is there." width="100%">
 
 Every batch is recorded on **FieldPilot > History** with its field group, operation, who applied it and
 where it came from (the screen, REST or WP-CLI). Open **details** to see each setting old value to new.
@@ -209,7 +209,7 @@ where it came from (the screen, REST or WP-CLI). Open **details** to see each se
 
 ## Know what is safe to edit
 
-<img src=".wordpress-org/screenshot-6.jpg" alt="The Dashboard with health cards and the field group table" width="100%">
+<img src=".wordpress-org/screenshot-2.jpg" alt="Open FieldPilot. It is in the WordPress menu on the left." width="100%">
 
 The **Dashboard** shows how many groups you can edit, the field types your ACF provides, and every change
 recorded. Groups stored in the database are **Editable**. Groups registered in PHP, or waiting in `acf-json`

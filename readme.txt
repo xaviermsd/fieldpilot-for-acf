@@ -170,12 +170,27 @@ AI you already use.
 
 == Screenshots ==
 
-1. Inline ACF Field Group creator with instant selection and safety gate
-2. Custom Field Builder and AI prompt generator with links to open your AI
-3. Side-by-side review workbench showing the diff preview and Target Isolated scope badge
-4. Non-destructive conflict resolution with transparent trade-offs (keep, replace, or duplicate)
-5. History screen with snapshots and rollback
-6. Dashboard showing field group health, editable database groups, and guided tour launcher
+1. Install it from your dashboard. Open Plugins, Add Plugin. You need Advanced Custom Fields too, free or PRO.
+2. Open FieldPilot. It is in the WordPress menu on the left.
+3. Choose your field group. Click Import JSON. The new fields will go into this group.
+4. Or make a new group right here. Skip this step if you already have one.
+5. Add your first field. Do the same for every field you need.
+6. Set the details if you need them. The same settings you know from ACF. You can leave them empty.
+7. Or add a common field in one click. You can change it in the list afterwards.
+8. Check your list. You can type in it too, in your own words.
+9. Give the prompt to your AI. Use the AI you already have. FieldPilot needs no key for it.
+10. The reply lands in the editor. Nothing on your site has changed yet.
+11. See every change first. This is only a preview. Nothing is written yet.
+12. It warns you about content. You see this only when a change could hide what you already wrote.
+13. You decide what happens. Pick one before you apply.
+14. Tick the boxes and apply. The button works only when you have ticked them all.
+15. Your new fields are ready. Open a room, and they are there to fill in.
+16. Changed your mind? Open FieldPilot, then History. Every change you applied is there.
+17. The change is undone. The six new fields are gone. Your first four stay.
+18. Export any field group. Open FieldPilot, then Export.
+19. Paste a normal ACF export. In the JSON Editor tab. No AI needed for this one.
+20. All the ACF field types. 32 with the free ACF, and 36 with ACF PRO. Open the third tab to see them.
+21. Start from a ready example. They are lower down on the same page.
 
 == Changelog ==
 
