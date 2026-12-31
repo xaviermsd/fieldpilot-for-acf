@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src=".wordpress-org/banner-1544x500.jpg" alt="FieldPilot: AI & JSON Copilot for ACF. Build ACF field groups from your AI's JSON." width="100%">
+  <img src="docs/banner.jpg" alt="FieldPilot: ACF field groups, built from JSON. Paste JSON, see the exact diff before anything is written, then apply." width="100%">
 </p>
 
 <p align="center">
