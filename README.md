@@ -19,8 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/tjdkqeMYfME"><img src="docs/video-showcase.jpg" alt="Play the FieldPilot video on YouTube (1:28)" width="720"></a><br>
-  <a href="https://youtu.be/tjdkqeMYfME"><b>Watch the video on YouTube (1:28)</b></a>
+  <a href="https://youtu.be/ewdDJODfdgk"><img src="docs/video-guide.jpg" alt="Play the FieldPilot guide on YouTube (2:28)" width="720"></a><br>
+  <a href="https://youtu.be/ewdDJODfdgk"><b>Watch the step by step guide on YouTube (2:28)</b></a><br>
+  <a href="https://youtu.be/tjdkqeMYfME">Short version (1:28)</a>
 </p>
 
 <p align="center">
