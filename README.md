@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="docs/fieldpilot-logo.gif" alt="" width="56" align="center"> FieldPilot: AI &amp; JSON Copilot for ACF
+  <img src=".wordpress-org/icon-128x128.gif" alt="" width="56" align="center"> FieldPilot: AI &amp; JSON Copilot for ACF
 </h1>
 
 <p align="center">
@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://wordpress.org/plugins/fieldpilot-for-acf/"><img src="https://img.shields.io/badge/WordPress.org-Get%20FieldPilot-c6ff3d?style=for-the-badge&logo=wordpress&logoColor=c6ff3d&labelColor=061019" alt="Get FieldPilot on WordPress.org"></a>
-  <a href="https://downloads.wordpress.org/plugin/fieldpilot-for-acf.latest-stable.zip"><img src="https://img.shields.io/badge/Download-Latest%20zip-2de2e6?style=for-the-badge&logo=github&logoColor=2de2e6&labelColor=061019" alt="Download the latest release zip"></a>
+  <a href="https://wordpress.org/plugins/fieldpilot-for-acf/"><img src="https://img.shields.io/badge/WordPress.org-Get%20FieldPilot-0046c7?style=for-the-badge&logo=wordpress&logoColor=ffffff&labelColor=142a5c" alt="Get FieldPilot on WordPress.org"></a>
+  <a href="https://downloads.wordpress.org/plugin/fieldpilot-for-acf.latest-stable.zip"><img src="https://img.shields.io/badge/Download-Latest%20zip-0046c7?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=142a5c" alt="Download the latest release zip"></a>
 </p>
 
 <p align="center">
@@ -25,12 +25,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/WordPress-6.5%2B-c6ff3d?labelColor=061019" alt="WordPress 6.5+">
-  <img src="https://img.shields.io/badge/PHP-8.1%2B-c6ff3d?labelColor=061019" alt="PHP 8.1+">
-  <img src="https://img.shields.io/badge/ACF-6.2%2B%20free%20and%20PRO-c6ff3d?labelColor=061019" alt="ACF 6.2+ free and PRO">
-  <img src="https://img.shields.io/badge/PHPStan-level%208-2de2e6?labelColor=061019" alt="PHPStan level 8">
-  <img src="https://img.shields.io/badge/API%20keys-none-2de2e6?labelColor=061019" alt="No API keys">
-  <img src="https://img.shields.io/badge/license-GPL--2.0--or--later-a9bdcc?labelColor=061019" alt="License GPL-2.0-or-later">
+  <img src="https://img.shields.io/badge/WordPress-6.5%2B-0046c7?labelColor=142a5c" alt="WordPress 6.5+">
+  <img src="https://img.shields.io/badge/PHP-8.1%2B-0046c7?labelColor=142a5c" alt="PHP 8.1+">
+  <img src="https://img.shields.io/badge/ACF-6.2%2B%20free%20and%20PRO-0046c7?labelColor=142a5c" alt="ACF 6.2+ free and PRO">
+  <img src="https://img.shields.io/badge/PHPStan-level%208-0046c7?labelColor=142a5c" alt="PHPStan level 8">
+  <img src="https://img.shields.io/badge/API%20keys-none-0046c7?labelColor=142a5c" alt="No API keys">
+  <img src="https://img.shields.io/badge/license-GPL--2.0--or--later-0046c7?labelColor=142a5c" alt="License GPL-2.0-or-later">
 </p>
 
 <p align="center">
@@ -422,6 +422,17 @@ For a security issue, please open a private report instead of a public issue.
 GPL-2.0-or-later. See [LICENSE](LICENSE).
 
 <p align="center">
-  <img src="docs/fieldpilot-logo.gif" alt="" width="32"><br>
+  <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20FieldPilot%20on%20GitHub%20and%20have%20a%20project%20in%20mind."><img src="https://raw.githubusercontent.com/xaviermsd/xaviermsd/main/assets/cta.jpg" width="100%" alt="Have a project in mind? Let's build it together. Tell us what slows your team down, and let's fix it. Chat on WhatsApp."></a>
+</p>
+
+<p align="center">
+  <a href="https://www.worklancio.in"><img src="https://raw.githubusercontent.com/xaviermsd/xaviermsd/main/assets/button-website.png" height="46" alt="Visit our website, worklancio.in"></a>&nbsp;
+  <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20FieldPilot%20on%20GitHub%20and%20have%20a%20project%20in%20mind."><img src="https://raw.githubusercontent.com/xaviermsd/xaviermsd/main/assets/button-whatsapp.png" height="46" alt="Chat on WhatsApp"></a>&nbsp;
+  <a href="https://www.worklancio.in/contact"><img src="https://raw.githubusercontent.com/xaviermsd/xaviermsd/main/assets/button-quote.png" height="46" alt="Get a free quote from Worklancio"></a>&nbsp;
+  <a href="https://www.linkedin.com/company/worklancio/"><img src="https://raw.githubusercontent.com/xaviermsd/xaviermsd/main/assets/button-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
+</p>
+
+<p align="center">
+  <img src=".wordpress-org/icon-128x128.gif" alt="" width="32"><br>
   <sub>Made by <a href="https://github.com/xaviermsd">Harsh Prajapati</a>, freelance web developer at <a href="https://www.worklancio.in">worklancio.in</a>. <a href="https://www.worklancio.in/work/fieldpilot">Read the case study</a>. Also by the same author: <a href="https://wordpress.org/plugins/menunest-smart-menu-manager/">MenuNest, the smart menu manager for WordPress</a>.</sub>
 </p>
